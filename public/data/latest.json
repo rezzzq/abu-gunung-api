@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:55:35Z",
+  "generatedAt": "2026-12-11T01:06:09Z",
   "volcanoes": [
     {
       "id": "SMR",
@@ -11,8 +11,8 @@
       "region": "Jawa Timur",
       "zone": "WIB",
       "vaac": {
-        "header": "FVAU02 ADRM 100400",
-        "issuedAt": "2026-12-10T04:00:00Z",
+        "header": "FVAU02 ADRM 102200",
+        "issuedAt": "2026-12-10T22:00:00Z",
         "volcano": "SEMERU 263300",
         "area": "INDONESIA",
         "position": {
@@ -20,43 +20,47 @@
           "lon": 112.9167
         },
         "elevationM": 3657,
-        "advisoryNumber": "2026/1405",
+        "advisoryNumber": "2026/1408",
         "infoSource": "CVGHM, HIMAWARI-9",
-        "eruptionDetails": "VA TO FL150 LAST OBS AT 10/0020Z MOV W",
-        "remarks": "VA NOT IDENTIFIABLE ON CURRENT SATELLITE IMAGERY DUE TO MET CLOUD. REGULAR GROUND REPORTS INDICATE DISCRETE ERUPTIONS ARE ONGOING. VA HEIGHT AND MOVEMENT BASED ON GROUND REPORTS AND MODEL GUIDANCE.",
-        "nextAdvisoryBy": "2026-12-10T10:00:00Z",
+        "eruptionDetails": "VA TO FL150, ERUPTION LAST OBS FM GROUND 10/1828Z",
+        "remarks": "VA NOT IDENTIFIABLE ON CURRENT SATELLITE IMAGERY DUE TO MET CLOUD. GROUND REPORTS INDICATE DISCRETE ERUPTIONS ARE ONGOING. VA HEIGHT AND MOVEMENT BASED ON GROUND REPORTS AND MODEL GUIDANCE. LOW CONFIDENCE IN MOVEMENT DIRECTION DUE TO LIGHT WINDS.",
+        "nextAdvisoryBy": "2026-12-11T04:00:00Z",
         "observation": {
           "kind": "EST",
-          "time": "2026-12-10T03:40:00Z",
+          "time": "2026-12-10T21:40:00Z",
           "layers": [
             {
               "baseFl": 0,
               "topFl": 150,
               "polygon": [
                 [
-                  113,
-                  -8.0833
-                ],
-                [
-                  112.95,
-                  -8.1833
-                ],
-                [
-                  112.2167,
+                  113.0667,
                   -7.9667
                 ],
                 [
-                  112.2,
-                  -7.6667
+                  113.2167,
+                  -8.15
                 ],
                 [
-                  112.5,
-                  -7.6
+                  113.2167,
+                  -8.45
+                ],
+                [
+                  112.9167,
+                  -8.5833
+                ],
+                [
+                  112.6167,
+                  -8.3333
+                ],
+                [
+                  112.7167,
+                  -7.95
                 ]
               ],
               "movement": {
-                "direction": "NW",
-                "speedKt": 10
+                "direction": "SE",
+                "speedKt": 5
               }
             }
           ]
@@ -64,31 +68,31 @@
         "forecasts": [
           {
             "hoursAhead": 6,
-            "time": "2026-12-10T09:40:00Z",
+            "time": "2026-12-11T03:40:00Z",
             "layers": [
               {
                 "baseFl": 0,
                 "topFl": 150,
                 "polygon": [
                   [
-                    113.0167,
+                    112.9333,
+                    -7.8667
+                  ],
+                  [
+                    113.2333,
                     -8.0667
                   ],
                   [
-                    112.9833,
-                    -8.1833
+                    113.1833,
+                    -8.5
                   ],
                   [
-                    112.4,
-                    -8.25
+                    112.75,
+                    -8.5167
                   ],
                   [
-                    112.1333,
-                    -7.9667
-                  ],
-                  [
-                    112.4833,
-                    -7.7333
+                    112.5833,
+                    -8.1167
                   ]
                 ],
                 "movement": null
@@ -97,31 +101,31 @@
           },
           {
             "hoursAhead": 12,
-            "time": "2026-12-10T15:40:00Z",
+            "time": "2026-12-11T09:40:00Z",
             "layers": [
               {
                 "baseFl": 0,
                 "topFl": 150,
                 "polygon": [
                   [
-                    112.9667,
-                    -8.0333
+                    113.15,
+                    -8.05
                   ],
                   [
-                    113,
-                    -8.15
+                    113.1,
+                    -8.3667
                   ],
                   [
-                    112.5667,
-                    -8.6167
+                    112.7,
+                    -8.35
                   ],
                   [
-                    112.2,
-                    -8.45
+                    112.55,
+                    -8
                   ],
                   [
-                    112.3,
-                    -8.0333
+                    112.8833,
+                    -7.8167
                   ]
                 ],
                 "movement": null
@@ -130,31 +134,31 @@
           },
           {
             "hoursAhead": 18,
-            "time": "2026-12-10T21:40:00Z",
+            "time": "2026-12-11T15:40:00Z",
             "layers": [
               {
                 "baseFl": 0,
                 "topFl": 150,
                 "polygon": [
                   [
-                    112.8833,
-                    -8.0333
+                    112.9167,
+                    -7.8333
                   ],
                   [
-                    113,
-                    -8.0667
+                    113.2,
+                    -8.0833
                   ],
                   [
-                    113.0333,
-                    -8.6667
+                    113.1333,
+                    -8.3833
                   ],
                   [
-                    112.6,
-                    -8.7333
-                  ],
-                  [
-                    112.35,
+                    112.6833,
                     -8.4167
+                  ],
+                  [
+                    112.55,
+                    -8.0333
                   ]
                 ],
                 "movement": null
@@ -162,11 +166,17 @@
             ]
           }
         ],
-        "raw": "FVAU02 ADRM 100400\nVA ADVISORY\nDTG: 20261210/0400Z\nVAAC: DARWIN\nVOLCANO: SEMERU 263300\nPSN: S0806 E11255\nAREA: INDONESIA\nSOURCE ELEV: 3657M AMSL\nADVISORY NR: 2026/1405\nINFO SOURCE: CVGHM, HIMAWARI-9\nERUPTION DETAILS: VA TO FL150 LAST OBS AT 10/0020Z MOV W\nEST VA DTG: 10/0340Z\nEST VA CLD: SFC/FL150 S0805 E11300 - S0811 E11257 - S0758\n        E11213 - S0740 E11212 - S0736 E11230 MOV NW 10KT\nFCST VA CLD +6 HR: 10/0940Z SFC/FL150 S0804 E11301 - S0811\n        E11259 - S0815 E11224 - S0758 E11208 - S0744 E11229\nFCST VA CLD +12 HR: 10/1540Z SFC/FL150 S0802 E11258 - S0809\n        E11300 - S0837 E11234 - S0827 E11212 - S0802 E11218\nFCST VA CLD +18 HR: 10/2140Z SFC/FL150 S0802 E11253 - S0804\n        E11300 - S0840 E11302 - S0844 E11236 - S0825 E11221\nRMK: VA NOT IDENTIFIABLE ON CURRENT SATELLITE IMAGERY DUE TO\n        MET CLOUD. REGULAR GROUND REPORTS INDICATE DISCRETE\n        ERUPTIONS ARE ONGOING. VA HEIGHT AND MOVEMENT BASED ON\n        GROUND REPORTS AND MODEL GUIDANCE.\nNXT ADVISORY: NO LATER THAN 20261210/1000Z=\n\nCopyright Commonwealth of Australia 2011, Bureau of Meteorology (ABN 92 637 533\n532).  Users of these web pages are deemed to have read and accepted the\nconditions described in the Copyright, Disclaimer, and Privacy statements\n(http://www.bom.gov.au/other/copyright.shtml)."
+        "raw": "FVAU02 ADRM 102200\nVA ADVISORY\nDTG: 20261210/2200Z\nVAAC: DARWIN\nVOLCANO: SEMERU 263300\nPSN: S0806 E11255\nAREA: INDONESIA\nSOURCE ELEV: 3657M AMSL\nADVISORY NR: 2026/1408\nINFO SOURCE: CVGHM, HIMAWARI-9\nERUPTION DETAILS: VA TO FL150, ERUPTION LAST OBS FM GROUND\n        10/1828Z\nEST VA DTG: 10/2140Z\nEST VA CLD: SFC/FL150 S0758 E11304 - S0809 E11313 - S0827\n        E11313 - S0835 E11255 - S0820 E11237 - S0757 E11243 MOV SE\n        05KT\nFCST VA CLD +6 HR: 11/0340Z SFC/FL150 S0752 E11256 - S0804\n        E11314 - S0830 E11311 - S0831 E11245 - S0807 E11235\nFCST VA CLD +12 HR: 11/0940Z SFC/FL150 S0803 E11309 - S0822\n        E11306 - S0821 E11242 - S0800 E11233 - S0749 E11253\nFCST VA CLD +18 HR: 11/1540Z SFC/FL150 S0750 E11255 - S0805\n        E11312 - S0823 E11308 - S0825 E11241 - S0802 E11233\nRMK: VA NOT IDENTIFIABLE ON CURRENT SATELLITE IMAGERY DUE TO\n        MET CLOUD. GROUND REPORTS INDICATE DISCRETE ERUPTIONS ARE\n        ONGOING. VA HEIGHT AND MOVEMENT BASED ON GROUND REPORTS AND\n        MODEL GUIDANCE. LOW CONFIDENCE IN MOVEMENT DIRECTION DUE TO\n        LIGHT WINDS.\nNXT ADVISORY: NO LATER THAN 20261211/0400Z=\n\nCopyright Commonwealth of Australia 2011, Bureau of Meteorology (ABN 92 637 533\n532).  Users of these web pages are deemed to have read and accepted the\nconditions described in the Copyright, Disclaimer, and Privacy statements\n(http://www.bom.gov.au/other/copyright.shtml)."
       },
       "advisorySource": "bom",
-      "graphic": "vag/SMR.png?v=202612100359",
+      "graphic": "vag/SMR.png?v=202612102157",
       "history": [
+        {
+          "number": "2026/1408",
+          "issuedAt": "2026-12-10T22:00:00Z",
+          "topFl": 150,
+          "direction": "SE"
+        },
         {
           "number": "2026/1405",
           "issuedAt": "2026-12-10T04:00:00Z",
@@ -340,12 +350,6 @@
           "issuedAt": "2026-11-27T16:20:00Z",
           "topFl": 150,
           "direction": "SW"
-        },
-        {
-          "number": "2026/1354",
-          "issuedAt": "2026-11-27T10:20:00Z",
-          "topFl": 150,
-          "direction": "W"
         }
       ],
       "active": true,
@@ -354,182 +358,12 @@
         "name": "Siaga"
       },
       "latestVona": {
-        "time": "2026-12-10T02:11:00Z",
+        "time": "2026-12-10T23:18:00Z",
         "colorCode": "Orange",
-        "title": "Semeru - 20261210/0211Z",
-        "text": "Eruption with volcanic ash cloud at 0211 UTC (0911 local). Best estimate of ash-cloud top is around 13683 FT (4276 M) above sea level or 1920 FT (600 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to north. Volcanic ash is observed to be gray. The intensity of volcanic ash is observed to be thick..",
-        "url": "https://magma.esdm.go.id/v1/vona/23458?signature=c13b8e1b090241a51102f7a8b2860e62efa8bf1b0294b88914e74dbd79c67e34"
+        "title": "Semeru - 20261210/2318Z",
+        "text": "Eruption with volcanic ash cloud at 2318 UTC (0618 local). Best estimate of ash-cloud top is around 13683 FT (4276 M) above sea level or 1920 FT (600 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to southwest. Volcanic ash is observed to be white to gray. The intensity of volcanic ash is observed to be thick..",
+        "url": "https://magma.esdm.go.id/v1/vona/23468?signature=d8d8ef76b2cf9d293b1af7a0500d6d48ee908918dc8284ce2049fc3d2b9e4f51"
       }
-    },
-    {
-      "id": "KAR",
-      "name": "Karangetang",
-      "gvp": "267020",
-      "lat": 2.7833,
-      "lon": 125.4,
-      "elevationM": 1797,
-      "region": "Siau, Sulawesi Utara",
-      "zone": "WITA",
-      "vaac": {
-        "header": "FVAU04 ADRM 100730",
-        "issuedAt": "2026-12-10T07:30:00Z",
-        "volcano": "KARANGETANG 267020",
-        "area": "INDONESIA",
-        "position": {
-          "lat": 2.7833,
-          "lon": 125.4
-        },
-        "elevationM": 1797,
-        "advisoryNumber": "2026/81",
-        "infoSource": "CVGHM, HIMAWARI-9",
-        "eruptionDetails": "VA LAST OBS TO FL090 AT 10/0610Z MOV W",
-        "remarks": "INTERMITTENT DISCRETE VA EMISSIONS OBSCURED BY MET CLOUD ON LATEST SATELLITE IMAGERY, HOWEVER EMISSIONS ASSUMED TO BE ONGOING. HEIGHT BASED ON 09/0931Z GROUND REPORT. MOVEMENT BASED ON SATELLITE IMAGERY AND MODEL GUIDANCE.",
-        "nextAdvisoryBy": "2026-12-10T13:30:00Z",
-        "observation": {
-          "kind": "EST",
-          "time": "2026-12-10T07:10:00Z",
-          "layers": [
-            {
-              "baseFl": 0,
-              "topFl": 90,
-              "polygon": [
-                [
-                  125.4333,
-                  2.7667
-                ],
-                [
-                  124.8,
-                  2.5
-                ],
-                [
-                  124.7167,
-                  2.8333
-                ],
-                [
-                  125.4333,
-                  2.8167
-                ]
-              ],
-              "movement": {
-                "direction": "W",
-                "speedKt": 10
-              }
-            }
-          ]
-        },
-        "forecasts": [
-          {
-            "hoursAhead": 6,
-            "time": "2026-12-10T13:10:00Z",
-            "layers": [
-              {
-                "baseFl": 0,
-                "topFl": 90,
-                "polygon": [
-                  [
-                    125.45,
-                    2.7667
-                  ],
-                  [
-                    124.8333,
-                    2.3833
-                  ],
-                  [
-                    124.7333,
-                    2.75
-                  ],
-                  [
-                    125.4167,
-                    2.8333
-                  ]
-                ],
-                "movement": null
-              }
-            ]
-          },
-          {
-            "hoursAhead": 12,
-            "time": "2026-12-10T19:10:00Z",
-            "layers": [
-              {
-                "baseFl": 0,
-                "topFl": 90,
-                "polygon": [
-                  [
-                    125.4167,
-                    2.8333
-                  ],
-                  [
-                    125.45,
-                    2.7667
-                  ],
-                  [
-                    124.8,
-                    2.4667
-                  ],
-                  [
-                    124.7333,
-                    2.8167
-                  ]
-                ],
-                "movement": null
-              }
-            ]
-          },
-          {
-            "hoursAhead": 18,
-            "time": "2026-12-11T01:10:00Z",
-            "layers": [
-              {
-                "baseFl": 0,
-                "topFl": 90,
-                "polygon": [
-                  [
-                    125.4333,
-                    2.75
-                  ],
-                  [
-                    124.7333,
-                    2.5667
-                  ],
-                  [
-                    124.7167,
-                    2.85
-                  ],
-                  [
-                    125.4167,
-                    2.8333
-                  ]
-                ],
-                "movement": null
-              }
-            ]
-          }
-        ],
-        "raw": "FVAU04 ADRM 100730\nVA ADVISORY\nDTG: 20261210/0730Z\nVAAC: DARWIN\nVOLCANO: KARANGETANG 267020\nPSN: N0247 E12524\nAREA: INDONESIA\nSOURCE ELEV: 1797M AMSL\nADVISORY NR: 2026/81\nINFO SOURCE: CVGHM, HIMAWARI-9\nERUPTION DETAILS: VA LAST OBS TO FL090 AT 10/0610Z MOV W\nEST VA DTG: 10/0710Z\nEST VA CLD: SFC/FL090 N0246 E12526 - N0230 E12448 - N0250\n        E12443 - N0249 E12526 MOV W 10KT\nFCST VA CLD +6 HR: 10/1310Z SFC/FL090 N0246 E12527 - N0223\n        E12450 - N0245 E12444 - N0250 E12525\nFCST VA CLD +12 HR: 10/1910Z SFC/FL090 N0250 E12525 - N0246\n        E12527 - N0228 E12448 - N0249 E12444\nFCST VA CLD +18 HR: 11/0110Z SFC/FL090 N0245 E12526 - N0234\n        E12444 - N0251 E12443 - N0250 E12525\nRMK: INTERMITTENT DISCRETE VA EMISSIONS OBSCURED BY MET\n        CLOUD ON LATEST SATELLITE IMAGERY, HOWEVER EMISSIONS ASSUMED\n        TO BE ONGOING. HEIGHT BASED ON 09/0931Z GROUND REPORT.\n        MOVEMENT BASED ON SATELLITE IMAGERY AND MODEL GUIDANCE.\nNXT ADVISORY: NO LATER THAN 20261210/1330Z=\n\nCopyright Commonwealth of Australia 2011, Bureau of Meteorology (ABN 92 637 533\n532).  Users of these web pages are deemed to have read and accepted the\nconditions described in the Copyright, Disclaimer, and Privacy statements\n(http://www.bom.gov.au/other/copyright.shtml)."
-      },
-      "advisorySource": "bom",
-      "graphic": "vag/KAR.png?v=202612100730",
-      "history": [
-        {
-          "number": "2026/81",
-          "issuedAt": "2026-12-10T07:30:00Z",
-          "topFl": 90,
-          "direction": "W"
-        },
-        {
-          "number": "2026/78",
-          "issuedAt": "2026-12-09T13:30:00Z",
-          "topFl": 90,
-          "direction": "SW"
-        }
-      ],
-      "active": true,
-      "activityLevel": {
-        "level": 2,
-        "name": "Waspada"
-      },
-      "latestVona": null
     },
     {
       "id": "DUK",
@@ -541,8 +375,8 @@
       "region": "Halmahera, Maluku Utara",
       "zone": "WIT",
       "vaac": {
-        "header": "FVAU01 ADRM 100524",
-        "issuedAt": "2026-12-10T05:24:00Z",
+        "header": "FVAU01 ADRM 102320",
+        "issuedAt": "2026-12-10T23:20:00Z",
         "volcano": "DUKONO 268010",
         "area": "INDONESIA",
         "position": {
@@ -550,47 +384,43 @@
           "lon": 127.9
         },
         "elevationM": 1229,
-        "advisoryNumber": "2026/1108",
+        "advisoryNumber": "2026/1111",
         "infoSource": "HIMAWARI-9",
-        "eruptionDetails": "VA TO FL080 OBS AT 10/0500Z MOV W",
-        "remarks": "VA PARTIALLY DISCERNIBLE ON LATEST SATELLITE IMAGERY. VA HEIGHT AND MOVEMENT BASED ON SAT IMG AND MODEL GUIDANCE.",
-        "nextAdvisoryBy": "2026-12-10T11:24:00Z",
+        "eruptionDetails": "VA TO FL080 LAST OBS AT 10/2300Z MOV SW",
+        "remarks": "CONTINUOUS VA EMISSION OBSERVED ON LATEST SATELLITE IMAGERY MOVING SW. EMISSION EXPECTED TO BE ONGOING. VA HEIGHT AND MOVEMENT BASED ON SAT IMAGE AND MODEL GUIDANCE.",
+        "nextAdvisoryBy": "2026-12-11T05:20:00Z",
         "observation": {
           "kind": "OBS",
-          "time": "2026-12-10T05:00:00Z",
+          "time": "2026-12-10T23:00:00Z",
           "layers": [
             {
               "baseFl": 0,
               "topFl": 80,
               "polygon": [
                 [
+                  127.9,
+                  1.7667
+                ],
+                [
                   127.9667,
                   1.6833
                 ],
                 [
-                  127.0667,
-                  0.5333
+                  126.5333,
+                  0.6167
                 ],
                 [
-                  126.2333,
-                  0.7667
+                  126.2167,
+                  0.85
                 ],
                 [
                   126.3167,
-                  1.6833
-                ],
-                [
-                  127.4167,
-                  1.9167
-                ],
-                [
-                  127.9167,
-                  1.7833
+                  1.25
                 ]
               ],
               "movement": {
-                "direction": "W",
-                "speedKt": 5
+                "direction": "SW",
+                "speedKt": 15
               }
             }
           ]
@@ -598,7 +428,7 @@
         "forecasts": [
           {
             "hoursAhead": 6,
-            "time": "2026-12-10T11:00:00Z",
+            "time": "2026-12-11T05:00:00Z",
             "layers": [
               {
                 "baseFl": 0,
@@ -609,24 +439,20 @@
                     1.6667
                   ],
                   [
-                    126.8667,
-                    0.4333
+                    126.6333,
+                    0.75
                   ],
                   [
-                    126.15,
+                    126.1167,
                     1.1
                   ],
                   [
-                    126.3167,
-                    1.8
-                  ],
-                  [
-                    127.2833,
-                    1.9667
+                    126.3667,
+                    1.65
                   ],
                   [
                     127.9333,
-                    1.7833
+                    1.8
                   ]
                 ],
                 "movement": null
@@ -635,7 +461,7 @@
           },
           {
             "hoursAhead": 12,
-            "time": "2026-12-10T17:00:00Z",
+            "time": "2026-12-11T11:00:00Z",
             "layers": [
               {
                 "baseFl": 0,
@@ -647,23 +473,19 @@
                   ],
                   [
                     127.9833,
-                    1.65
+                    1.6333
                   ],
                   [
-                    126.8667,
-                    0.4333
+                    126.65,
+                    0.8833
                   ],
                   [
-                    126.1667,
-                    1.05
+                    125.9833,
+                    1.0333
                   ],
                   [
-                    126.3167,
-                    1.7333
-                  ],
-                  [
-                    127.15,
-                    1.95
+                    126.3667,
+                    1.55
                   ]
                 ],
                 "movement": null
@@ -672,35 +494,31 @@
           },
           {
             "hoursAhead": 18,
-            "time": "2026-12-10T23:00:00Z",
+            "time": "2026-12-11T17:00:00Z",
             "layers": [
               {
                 "baseFl": 0,
                 "topFl": 80,
                 "polygon": [
                   [
+                    127.9,
+                    1.7667
+                  ],
+                  [
                     127.9667,
-                    1.65
+                    1.6667
                   ],
                   [
-                    126.8667,
-                    0.4167
+                    126.6333,
+                    0.6833
                   ],
                   [
-                    126.1667,
-                    1.05
+                    126.2333,
+                    1
                   ],
                   [
-                    126.3167,
-                    1.8167
-                  ],
-                  [
-                    127.15,
-                    1.9667
-                  ],
-                  [
-                    127.9333,
-                    1.7833
+                    126.25,
+                    1.5333
                   ]
                 ],
                 "movement": null
@@ -708,11 +526,17 @@
             ]
           }
         ],
-        "raw": "FVAU01 ADRM 100524\nVA ADVISORY\nDTG: 20261210/0524Z\nVAAC: DARWIN\nVOLCANO: DUKONO 268010\nPSN: N0142 E12754\nAREA: INDONESIA\nSOURCE ELEV: 1229M AMSL\nADVISORY NR: 2026/1108\nINFO SOURCE: HIMAWARI-9\nERUPTION DETAILS: VA TO FL080 OBS AT 10/0500Z MOV W\nOBS VA DTG: 10/0500Z\nOBS VA CLD: SFC/FL080 N0141 E12758 - N0032 E12704 - N0046\n        E12614 - N0141 E12619 - N0155 E12725 - N0147 E12755 MOV W\n        05KT\nFCST VA CLD +6 HR: 10/1100Z SFC/FL080 N0140 E12759 - N0026\n        E12652 - N0106 E12609 - N0148 E12619 - N0158 E12717 - N0147\n        E12756\nFCST VA CLD +12 HR: 10/1700Z SFC/FL080 N0147 E12756 - N0139\n        E12759 - N0026 E12652 - N0103 E12610 - N0144 E12619 - N0157\n        E12709\nFCST VA CLD +18 HR: 10/2300Z SFC/FL080 N0139 E12758 - N0025\n        E12652 - N0103 E12610 - N0149 E12619 - N0158 E12709 - N0147\n        E12756\nRMK: VA PARTIALLY DISCERNIBLE ON LATEST SATELLITE IMAGERY.\n        VA HEIGHT AND MOVEMENT BASED ON SAT IMG AND MODEL GUIDANCE.\nNXT ADVISORY: NO LATER THAN 20261210/1124Z=\n\nCopyright Commonwealth of Australia 2011, Bureau of Meteorology (ABN 92 637 533\n532).  Users of these web pages are deemed to have read and accepted the\nconditions described in the Copyright, Disclaimer, and Privacy statements\n(http://www.bom.gov.au/other/copyright.shtml)."
+        "raw": "FVAU01 ADRM 102320\nVA ADVISORY\nDTG: 20261210/2320Z\nVAAC: DARWIN\nVOLCANO: DUKONO 268010\nPSN: N0142 E12754\nAREA: INDONESIA\nSOURCE ELEV: 1229M AMSL\nADVISORY NR: 2026/1111\nINFO SOURCE: HIMAWARI-9\nERUPTION DETAILS: VA TO FL080 LAST OBS AT 10/2300Z MOV SW\nOBS VA DTG: 10/2300Z\nOBS VA CLD: SFC/FL080 N0146 E12754 - N0141 E12758 - N0037\n        E12632 - N0051 E12613 - N0115 E12619 MOV SW 15KT\nFCST VA CLD +6 HR: 11/0500Z SFC/FL080 N0140 E12759 - N0045\n        E12638 - N0106 E12607 - N0139 E12622 - N0148 E12756\nFCST VA CLD +12 HR: 11/1100Z SFC/FL080 N0147 E12756 - N0138\n        E12759 - N0053 E12639 - N0102 E12559 - N0133 E12622\nFCST VA CLD +18 HR: 11/1700Z SFC/FL080 N0146 E12754 - N0140\n        E12758 - N0041 E12638 - N0100 E12614 - N0132 E12615\nRMK: CONTINUOUS VA EMISSION OBSERVED ON LATEST SATELLITE\n        IMAGERY MOVING SW. EMISSION EXPECTED TO BE ONGOING. VA\n        HEIGHT AND MOVEMENT BASED ON SAT IMAGE AND MODEL GUIDANCE.\nNXT ADVISORY: NO LATER THAN 20261211/0520Z=\n\nCopyright Commonwealth of Australia 2011, Bureau of Meteorology (ABN 92 637 533\n532).  Users of these web pages are deemed to have read and accepted the\nconditions described in the Copyright, Disclaimer, and Privacy statements\n(http://www.bom.gov.au/other/copyright.shtml)."
       },
       "advisorySource": "bom",
-      "graphic": "vag/DUK.png?v=202612100524",
+      "graphic": "vag/DUK.png?v=202612102321",
       "history": [
+        {
+          "number": "2026/1111",
+          "issuedAt": "2026-12-10T23:20:00Z",
+          "topFl": 80,
+          "direction": "SW"
+        },
         {
           "number": "2026/1108",
           "issuedAt": "2026-12-10T05:24:00Z",
@@ -886,12 +710,6 @@
           "issuedAt": "2026-11-28T03:10:00Z",
           "topFl": 70,
           "direction": "N"
-        },
-        {
-          "number": "2026/1056",
-          "issuedAt": "2026-11-27T21:20:00Z",
-          "topFl": 70,
-          "direction": "N"
         }
       ],
       "active": true,
@@ -911,8 +729,8 @@
       "region": "Halmahera, Maluku Utara",
       "zone": "WIT",
       "vaac": {
-        "header": "FVAU03 ADRM 100500",
-        "issuedAt": "2026-12-10T05:00:00Z",
+        "header": "FVAU03 ADRM 102300",
+        "issuedAt": "2026-12-10T23:00:00Z",
         "volcano": "IBU 268030",
         "area": "INDONESIA",
         "position": {
@@ -920,30 +738,30 @@
           "lon": 127.6333
         },
         "elevationM": 1325,
-        "advisoryNumber": "2026/1398",
+        "advisoryNumber": "2026/1401",
         "infoSource": "HIMAWARI-9, CVGHM",
-        "eruptionDetails": "VA TO FL070 OBS AT 10/0440Z MOV W",
-        "remarks": "VA PARTIALLY DISCERNIBLE ON LATEST SATELLITE IMAGERY. VA HEIGHT AND MOVEMENT BASED ON SAT IMG, GROUND REPORT AT 10/0318Z AND MODEL GUIDANCE.",
-        "nextAdvisoryBy": "2026-12-10T11:00:00Z",
+        "eruptionDetails": "VA TO FL070 OBS ON SAT MOV SW",
+        "remarks": "DISCRETE VA EMISSIONS IDENTIFIABLE ON SATELLITE IMAGERY MOVING SW. GROUND REPORTS INDICATE ERUPTIONS ARE ONGOING. VA HEIGHT AND MOVEMENT BASED ON SAT IMAGERY, GROUND REPORTS AND MODEL GUIDANCE.",
+        "nextAdvisoryBy": "2026-12-11T05:00:00Z",
         "observation": {
-          "kind": "OBS",
-          "time": "2026-12-10T04:40:00Z",
+          "kind": "EST",
+          "time": "2026-12-10T22:40:00Z",
           "layers": [
             {
               "baseFl": 0,
               "topFl": 70,
               "polygon": [
                 [
-                  127.6833,
+                  127.6667,
                   1.4667
                 ],
                 [
-                  126.7167,
+                  126.7667,
                   0.9167
                 ],
                 [
-                  126.5667,
-                  1.5667
+                  126.6,
+                  1.35
                 ],
                 [
                   127.65,
@@ -951,8 +769,8 @@
                 ]
               ],
               "movement": {
-                "direction": "W",
-                "speedKt": 10
+                "direction": "SW",
+                "speedKt": 15
               }
             }
           ]
@@ -960,7 +778,7 @@
         "forecasts": [
           {
             "hoursAhead": 6,
-            "time": "2026-12-10T10:40:00Z",
+            "time": "2026-12-11T04:40:00Z",
             "layers": [
               {
                 "baseFl": 0,
@@ -968,15 +786,15 @@
                 "polygon": [
                   [
                     127.6833,
+                    1.4833
+                  ],
+                  [
+                    126.7667,
+                    0.9167
+                  ],
+                  [
+                    126.55,
                     1.4667
-                  ],
-                  [
-                    126.7333,
-                    0.8667
-                  ],
-                  [
-                    126.5833,
-                    1.5
                   ],
                   [
                     127.65,
@@ -989,7 +807,7 @@
           },
           {
             "hoursAhead": 12,
-            "time": "2026-12-10T16:40:00Z",
+            "time": "2026-12-11T10:40:00Z",
             "layers": [
               {
                 "baseFl": 0,
@@ -1000,12 +818,12 @@
                     1.4667
                   ],
                   [
-                    126.7333,
-                    0.8667
+                    126.75,
+                    0.9167
                   ],
                   [
-                    126.5833,
-                    1.5
+                    126.55,
+                    1.45
                   ],
                   [
                     127.65,
@@ -1018,27 +836,27 @@
           },
           {
             "hoursAhead": 18,
-            "time": "2026-12-10T22:40:00Z",
+            "time": "2026-12-11T16:40:00Z",
             "layers": [
               {
                 "baseFl": 0,
                 "topFl": 70,
                 "polygon": [
                   [
-                    127.65,
-                    1.5333
-                  ],
-                  [
-                    127.6833,
+                    127.6667,
                     1.4667
                   ],
                   [
                     126.7667,
-                    0.7833
+                    0.9167
                   ],
                   [
-                    126.5167,
-                    1.3833
+                    126.5667,
+                    1.4333
+                  ],
+                  [
+                    127.65,
+                    1.5333
                   ]
                 ],
                 "movement": null
@@ -1046,11 +864,17 @@
             ]
           }
         ],
-        "raw": "FVAU03 ADRM 100500\nVA ADVISORY\nDTG: 20261210/0500Z\nVAAC: DARWIN\nVOLCANO: IBU 268030\nPSN: N0129 E12738\nAREA: INDONESIA\nSOURCE ELEV: 1325M AMSL\nADVISORY NR: 2026/1398\nINFO SOURCE: HIMAWARI-9, CVGHM\nERUPTION DETAILS: VA TO FL070 OBS AT 10/0440Z MOV W\nOBS VA DTG: 10/0440Z\nOBS VA CLD: SFC/FL070 N0128 E12741 - N0055 E12643 - N0134\n        E12634 - N0132 E12739 MOV W 10KT\nFCST VA CLD +6 HR: 10/1040Z SFC/FL070 N0128 E12741 - N0052\n        E12644 - N0130 E12635 - N0132 E12739\nFCST VA CLD +12 HR: 10/1640Z SFC/FL070 N0128 E12741 - N0052\n        E12644 - N0130 E12635 - N0132 E12739\nFCST VA CLD +18 HR: 10/2240Z SFC/FL070 N0132 E12739 - N0128\n        E12741 - N0047 E12646 - N0123 E12631\nRMK: VA PARTIALLY DISCERNIBLE ON LATEST SATELLITE IMAGERY.\n        VA HEIGHT AND MOVEMENT BASED ON SAT IMG, GROUND REPORT AT\n        10/0318Z AND MODEL GUIDANCE.\nNXT ADVISORY: NO LATER THAN 20261210/1100Z=\n\nCopyright Commonwealth of Australia 2011, Bureau of Meteorology (ABN 92 637 533\n532).  Users of these web pages are deemed to have read and accepted the\nconditions described in the Copyright, Disclaimer, and Privacy statements\n(http://www.bom.gov.au/other/copyright.shtml)."
+        "raw": "FVAU03 ADRM 102300\nVA ADVISORY\nDTG: 20261210/2300Z\nVAAC: DARWIN\nVOLCANO: IBU 268030\nPSN: N0129 E12738\nAREA: INDONESIA\nSOURCE ELEV: 1325M AMSL\nADVISORY NR: 2026/1401\nINFO SOURCE: HIMAWARI-9, CVGHM\nERUPTION DETAILS: VA TO FL070 OBS ON SAT MOV SW\nEST VA DTG: 10/2240Z\nEST VA CLD: SFC/FL070 N0128 E12740 - N0055 E12646 - N0121\n        E12636 - N0132 E12739 MOV SW 15KT\nFCST VA CLD +6 HR: 11/0440Z SFC/FL070 N0129 E12741 - N0055\n        E12646 - N0128 E12633 - N0132 E12739\nFCST VA CLD +12 HR: 11/1040Z SFC/FL070 N0128 E12741 - N0055\n        E12645 - N0127 E12633 - N0132 E12739\nFCST VA CLD +18 HR: 11/1640Z SFC/FL070 N0128 E12740 - N0055\n        E12646 - N0126 E12634 - N0132 E12739\nRMK: DISCRETE VA EMISSIONS IDENTIFIABLE ON SATELLITE IMAGERY\n        MOVING SW. GROUND REPORTS INDICATE ERUPTIONS ARE ONGOING. VA\n        HEIGHT AND MOVEMENT BASED ON SAT IMAGERY, GROUND REPORTS AND\n        MODEL GUIDANCE.\nNXT ADVISORY: NO LATER THAN 20261211/0500Z=\n\nCopyright Commonwealth of Australia 2011, Bureau of Meteorology (ABN 92 637 533\n532).  Users of these web pages are deemed to have read and accepted the\nconditions described in the Copyright, Disclaimer, and Privacy statements\n(http://www.bom.gov.au/other/copyright.shtml)."
       },
       "advisorySource": "bom",
-      "graphic": "vag/IBU.png?v=202612100457",
+      "graphic": "vag/IBU.png?v=202612102302",
       "history": [
+        {
+          "number": "2026/1401",
+          "issuedAt": "2026-12-10T23:00:00Z",
+          "topFl": 70,
+          "direction": "SW"
+        },
         {
           "number": "2026/1398",
           "issuedAt": "2026-12-10T05:00:00Z",
@@ -1224,12 +1048,6 @@
           "issuedAt": "2026-11-27T23:30:00Z",
           "topFl": 70,
           "direction": "NW"
-        },
-        {
-          "number": "2026/1348",
-          "issuedAt": "2026-11-27T17:30:00Z",
-          "topFl": 70,
-          "direction": "NW"
         }
       ],
       "active": true,
@@ -1237,13 +1055,7 @@
         "level": 2,
         "name": "Waspada"
       },
-      "latestVona": {
-        "time": "2026-12-09T12:06:00Z",
-        "colorCode": "Orange",
-        "title": "Ibu - 20261209/1206Z",
-        "text": "Eruption with volcanic ash cloud at 1206 UTC (2106 local). Best estimate of ash-cloud top is around 5840 FT (1825 M) above sea level or 1600 FT (500 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to southeast. Volcanic ash is observed to be gray. The intensity of volcanic ash is observed to be medium..",
-        "url": "https://magma.esdm.go.id/v1/vona/23450?signature=1a38649f9e79167bafce86e9e39065757b72db052d8f88a83e34853d06928f1e"
-      }
+      "latestVona": null
     },
     {
       "id": "AWU",
@@ -1295,10 +1107,12 @@
       "lat": -6.126,
       "lon": 106.656,
       "site": "https://soekarnohatta.injourneyairports.id/",
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WIII 100730Z 34010KT 300V020 7000 SCT020 33/26 Q1007 NOSIG RMK FU IN CLIMB OUT",
-      "visibilityM": 7000,
-      "weather": [],
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WIII 110100Z 19004KT 150V240 5000 HZ FEW020 30/25 Q1011 NOSIG",
+      "visibilityM": 5000,
+      "weather": [
+        "HZ"
+      ],
       "ash": false,
       "notam": null
     },
@@ -1309,10 +1123,12 @@
       "city": "Jakarta",
       "lat": -6.267,
       "lon": 106.891,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WIHH 100730Z 35008KT 8000 TS FEW014CB SCT016 33/24 Q1007 NOSIG RMK CB AND RA TO S",
-      "visibilityM": 8000,
-      "weather": [],
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WIHH 110100Z 00000KT 5000 HZ FEW020 29/26 Q1011 NOSIG",
+      "visibilityM": 5000,
+      "weather": [
+        "HZ"
+      ],
       "ash": false,
       "notam": null
     },
@@ -1352,10 +1168,12 @@
       "city": "Bandar Lampung",
       "lat": -5.243,
       "lon": 105.179,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WILL 100730Z 33003KT 260V060 9999 FEW020 34/22 Q1007 NOSIG",
-      "visibilityM": 10000,
-      "weather": [],
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WILL 110100Z VRB02KT 5000 HZ NSC 30/26 Q1011 NOSIG",
+      "visibilityM": 5000,
+      "weather": [
+        "HZ"
+      ],
       "ash": false,
       "notam": null
     },
@@ -1366,12 +1184,10 @@
       "city": "Palembang",
       "lat": -2.898,
       "lon": 104.7,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WIPP 100730Z 16005KT 130V200 9000 -RA FEW014CB SCT015 30/25 Q1007 NOSIG",
-      "visibilityM": 9000,
-      "weather": [
-        "-RA"
-      ],
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WIPP 110100Z 27005KT 230V300 9999 SCT015 28/25 Q1011 NOSIG",
+      "visibilityM": 10000,
+      "weather": [],
       "ash": false,
       "notam": null
     },
@@ -1410,8 +1226,8 @@
       "city": "Padang",
       "lat": -0.787,
       "lon": 100.281,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WIEE 100730Z 22003KT 140V290 9999 FEW020 30/27 Q1008 NOSIG",
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WIEE 110100Z 36005KT 9999 FEW020 25/25 Q1010 NOSIG",
       "visibilityM": 10000,
       "weather": [],
       "ash": false,
@@ -1424,9 +1240,9 @@
       "city": "Pekanbaru",
       "lat": 0.461,
       "lon": 101.445,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WIBB 100730Z 32004KT 9000 BKN011 31/24 Q1006 NOSIG",
-      "visibilityM": 9000,
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WIBB 110100Z 20007KT 7000 FEW011 27/25 Q1010 NOSIG",
+      "visibilityM": 7000,
       "weather": [],
       "ash": false,
       "notam": null
@@ -1438,10 +1254,12 @@
       "city": "Medan",
       "lat": 3.642,
       "lon": 98.885,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WIMM 100730Z 02011KT 340V060 9999 SCT017 31/26 Q1007 NOSIG",
-      "visibilityM": 10000,
-      "weather": [],
+      "observedAt": "2026-12-11T00:30:00Z",
+      "raw": "METAR WIMM 110030Z 21003KT 170V230 4000 BR SCT017 27/26 Q1010 NOSIG",
+      "visibilityM": 4000,
+      "weather": [
+        "BR"
+      ],
       "ash": false,
       "notam": null
     },
@@ -1452,8 +1270,8 @@
       "city": "Banda Aceh",
       "lat": 5.523,
       "lon": 95.42,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WITT 100730Z 32005KT 270V350 9999 SCT018 30/25 Q1008 RERA NOSIG",
+      "observedAt": "2026-12-11T00:30:00Z",
+      "raw": "METAR WITT 110030Z 14003KT 100V180 9999 FEW018 24/24 Q1010 NOSIG",
       "visibilityM": 10000,
       "weather": [],
       "ash": false,
@@ -1466,8 +1284,8 @@
       "city": "Batam",
       "lat": 1.121,
       "lon": 104.119,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WIDD 100730Z 08007KT 9999 FEW014CB 31/26 Q1008 NOSIG RMK CB TO NW AND SW",
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WIDD 110100Z 01003KT 300V050 9999 SCT014 31/27 Q1011",
       "visibilityM": 10000,
       "weather": [],
       "ash": false,
@@ -1480,9 +1298,9 @@
       "city": "Semarang",
       "lat": -6.973,
       "lon": 110.375,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WAHS 100730Z 33008KT 8000 SCT018 32/27 Q1007 NOSIG",
-      "visibilityM": 8000,
+      "observedAt": "2026-12-11T00:30:00Z",
+      "raw": "METAR WAHS 110030Z 06004KT 7000 FEW018 31/25 Q1010 NOSIG",
+      "visibilityM": 7000,
       "weather": [],
       "ash": false,
       "notam": null
@@ -1495,8 +1313,8 @@
       "lat": -7.905,
       "lon": 110.057,
       "site": "https://yogyakarta-airport.co.id/",
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WAHI 100730Z 20007KT 150V240 9999 FEW020 31/26 Q1007 NOSIG",
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WAHI 110100Z 21004KT 140V260 9999 FEW018 28/25 Q1012 NOSIG",
       "visibilityM": 10000,
       "weather": [],
       "ash": false,
@@ -1524,9 +1342,9 @@
       "lat": -7.38,
       "lon": 112.787,
       "site": "https://juanda-airport.com/",
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WARR 100730Z 01008KT 9999 FEW020 33/27 Q1006 NOSIG",
-      "visibilityM": 10000,
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WARR 110100Z 17004KT 9000 NSC 31/27 Q1011 NOSIG",
+      "visibilityM": 9000,
       "weather": [],
       "ash": false,
       "notam": null
@@ -1552,8 +1370,8 @@
       "city": "Banyuwangi",
       "lat": -8.31,
       "lon": 114.34,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WADY 100730Z 09008KT 9000 SCT019 33/26 Q1007 NOSIG",
+      "observedAt": "2026-12-11T00:30:00Z",
+      "raw": "METAR WADY 110030Z 25003KT 9000 SCT018 31/27 Q1011 NOSIG",
       "visibilityM": 9000,
       "weather": [],
       "ash": false,
@@ -1567,8 +1385,8 @@
       "lat": -8.748,
       "lon": 115.167,
       "site": "https://ngurahrai.injourneyairports.id/",
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WADD 100730Z 16005KT 020V180 9999 FEW015CB BKN016 35/27 Q1007 NOSIG",
+      "observedAt": "2026-12-11T00:30:00Z",
+      "raw": "METAR WADD 110030Z 27003KT 9999 SCT016 32/26 Q1011 NOSIG",
       "visibilityM": 10000,
       "weather": [],
       "ash": false,
@@ -1582,9 +1400,9 @@
       "lat": -8.757,
       "lon": 116.277,
       "site": "https://lombok-airport.co.id/",
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WADL 100730Z 29008KT 6000 TS FEW015CB SCT016 27/22 Q1008 NOSIG RMK CB TO N",
-      "visibilityM": 6000,
+      "observedAt": "2026-12-11T00:30:00Z",
+      "raw": "METAR WADL 110030Z VRB02KT 8000 SCT016 30/26 Q1012 NOSIG",
+      "visibilityM": 8000,
       "weather": [],
       "ash": false,
       "notam": null
@@ -1680,9 +1498,9 @@
       "city": "Kupang",
       "lat": -10.171,
       "lon": 123.671,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WATT 100730Z 21019KT 9000 FEW015CB BKN017 31/25 Q1007 NOSIG RMK CB TO SE UNTIL SW",
-      "visibilityM": 9000,
+      "observedAt": "2026-12-11T00:30:00Z",
+      "raw": "METAR WATT 110030Z 34004KT 9999 FEW018 31/25 Q1011 NOSIG",
+      "visibilityM": 10000,
       "weather": [],
       "ash": false,
       "notam": null
@@ -1695,8 +1513,8 @@
       "lat": -5.062,
       "lon": 119.554,
       "site": "https://hasanuddin-airport.co.id/",
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WAAA 100730Z 30009KT 9999 FEW017CB SCT018 31/26 Q1007 NOSIG RMK CB IN APCH",
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WAAA 110100Z VRB04KT 9999 FEW017CB FEW018 30/26 Q1012 NOSIG RMK CB IN APCH",
       "visibilityM": 10000,
       "weather": [],
       "ash": false,
@@ -1709,9 +1527,9 @@
       "city": "Manado",
       "lat": 1.549,
       "lon": 124.926,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WAMM 100730Z 35004KT 300V020 9000 SCT018 29/26 Q1010 RERA NOSIG",
-      "visibilityM": 9000,
+      "observedAt": "2026-12-11T00:30:00Z",
+      "raw": "METAR WAMM 110030Z 08006KT 040V120 9999 FEW019 30/26 Q1014 NOSIG",
+      "visibilityM": 10000,
       "weather": [],
       "ash": false,
       "notam": null
@@ -1765,21 +1583,21 @@
       "city": "Ambon",
       "lat": -3.71,
       "lon": 128.089,
-      "observedAt": "2026-12-10T07:30:00Z",
-      "raw": "METAR WAPP 100730Z VRB02KT 9999 SCT017 33/25 Q1006 NOSIG",
+      "observedAt": "2026-12-11T01:00:00Z",
+      "raw": "METAR WAPP 110100Z 06008KT 9999 SCT016 33/25 Q1010 NOSIG",
       "visibilityM": 10000,
       "weather": [],
       "ash": false,
       "notam": null
     }
   ],
-  "magmaFetchedAt": "2026-12-10T07:55:35Z",
+  "magmaFetchedAt": "2026-12-11T01:06:09Z",
   "notes": [
     "vaac: TEST sources differ: noaa newest 2026-10-06T01:05:00Z, bom newest 2026-11-18T02:00:00Z; using the newer"
   ],
   "satellite": {
     "layer": "Himawari_AHI_Band13_Clean_Infrared",
-    "latestFrameTime": "2026-12-10T07:30:00Z"
+    "latestFrameTime": "2026-12-11T00:00:00Z"
   },
   "sourceErrors": []
 }
